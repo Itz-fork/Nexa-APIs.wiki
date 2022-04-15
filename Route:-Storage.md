@@ -22,3 +22,7 @@ limit = 524288000
 >
 > - _You can also use nested dirs like `Somewhere/Downloads` in `path_to` variable_
 > - _Use [convertlive](https://convertlive.com/u/convert/megabytes/to/bytes) when changing the `limit` varaible_
+
+
+## Warning :warning: 
+If you are depoying this on [Heroku](https://www.heroku.com/), your files will be deleted after a restart ([Read why?](https://devcenter.heroku.com/articles/active-storage-on-heroku))
