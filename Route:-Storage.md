@@ -25,4 +25,4 @@ limit = 524288000
 
 
 ## Warning :warning: 
-If you are depoying this on [Heroku](https://www.heroku.com/), your files will be deleted after a restart ([Read why?](https://devcenter.heroku.com/articles/active-storage-on-heroku))
+If you are deploying this on [Heroku](https://www.heroku.com/), your files will be deleted after a restart ([Read why?](https://devcenter.heroku.com/articles/active-storage-on-heroku))
