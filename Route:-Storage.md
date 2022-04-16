@@ -2,7 +2,7 @@
 Store files in the api's server
 
 ## Configuration
-You can find the config file at [`api/config/storageConf.py`](https://github.com/Itz-fork/Nexa-APIs/api/config/storageConf.py). It'll be something like this,
+You can find the config file at [`api/config/storageConf.py`](https://github.com/Itz-fork/Nexa-APIs/tree/master/api/config/storageConf.py). It'll be something like this,
 
 ```python
 
